@@ -37,7 +37,7 @@
 
         src = ./.;
 
-        vendorHash = "sha256-4FrLHwbZqvRE547PfeZowwNH1+zI4Ut04wtyvUfxGug=";
+        vendorHash = "sha256-cxWN3o/1quizRIoBoz1QKwhtath9q9dScFsL2louEAI=";
 
         env.CGO_ENABLED = 0;
 

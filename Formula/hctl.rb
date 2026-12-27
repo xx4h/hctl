@@ -2,8 +2,8 @@ class Hctl < Formula
   desc "Tool to control your Home Assistant devices from the command-line"
   homepage "https://github.com/xx4h/hctl"
   url "https://github.com/xx4h/hctl.git",
-      tag:      "v0.9.1",
-      revision: "058990c51d4059ff0328d65d09e4c9b5841d5f6c"
+      tag:      "v0.9.2",
+      revision: "2577fd3b0a239920b9f10a205e2d709eadd60819"
   license "Apache-2.0"
   head "https://github.com/xx4h/hctl.git", branch: "main"
 
